@@ -1,10 +1,10 @@
 {
-  "name": "disk-doctor",
+  "name": "devdiag-doctor",
   "version": "0.1.0",
-  "description": "A developer-focused CLI for diagnosing disk usage.",
+  "description": "A developer-focused CLI for diagnosing local development environment issues.",
   "type": "module",
   "bin": {
-    "disk-doctor": "./dist/cli.js"
+    "devdiag-doctor": "./dist/cli.js"
   },
   "files": [
     "dist",
@@ -23,8 +23,9 @@
   },
   "keywords": [
     "cli",
-    "disk",
-    "storage",
+    "devdiag",
+    "doctor",
+    "developer-environment",
     "diagnostics",
     "developer-tools"
   ],

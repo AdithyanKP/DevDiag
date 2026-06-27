@@ -1,8 +1,8 @@
-# disk-doctor
+# DevDiag
 
-A developer-focused Node.js CLI for diagnosing disk usage.
+A developer-focused Node.js CLI for diagnosing local development environment issues.
 
-This project is intentionally being built milestone by milestone. Milestone 1 sets up the publishable TypeScript CLI foundation. Disk scanning is not implemented yet.
+This project is intentionally being built milestone by milestone. Milestone 1 sets up the publishable TypeScript CLI foundation. Diagnostics are not implemented yet.
 
 ## Requirements
 
@@ -39,7 +39,7 @@ Link it locally as a real command:
 
 ```sh
 npm link
-disk-doctor --help
+devdiag-doctor --help
 ```
 
 ## Publishing
